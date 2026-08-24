@@ -1,0 +1,47 @@
+[
+  {
+    "id": "major-00-el-loco",
+    "name": "El Loco",
+    "number": 0,
+    "arcana_type": "major",
+    "suit": null,
+    "element": "Aire",
+    "keywords": ["nuevos comienzos", "inocencia", "espontaneidad", "libertad"],
+    "meanings": {
+      "upright": "Inicio de un viaje espiritual o físico, confianza ciega en el universo, tomar riesgos calculados.",
+      "reversed": "Imprudencia, negligencia, miedo al cambio o caer en tonterías por falta de planificación."
+    },
+    "description": "Un joven a punto de dar un paso al vacío hacia un acantilado, acompañado de un perro blanco y llevando un pequeño atillo.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/The_Fool_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_Fool_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+    "id": "major-01-el-mago",
+    "name": "El Mago",
+    "number": 1,
+    "arcana_type": "major",
+    "suit": null,
+    "element": "Fuego",
+    "keywords": ["manifestación", "recursos", "poder personal", "acción"],
+    "meanings": {
+      "upright": "Tienes todas las herramientas necesarias para transformar una idea en realidad. Concentración y fuerza de voluntad.",
+      "reversed": "Manipulación, talentos desperdiciados, engaño o falta de dirección."
+    },
+    "description": "Una figura de pie con una mano apuntando al cielo y otra a la tierra, con los cuatro elementos sobre su mesa.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/The_Magician_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_Magician_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+    "id": "minor-copas-01",
+    "name": "As de Copas",
+    "number": 1,
+    "arcana_type": "minor",
+    "suit": "copas",
+    "element": "Agua",
+    "keywords": ["amor", "intuición", "creatividad", "nuevas emociones"],
+    "meanings": {
+      "upright": "Despertar emocional, inicio de un vínculo profundo, paz interior y fluidez espiritual.",
+      "reversed": "Bloqueo emocional, desamor, represión de sentimientos o apego tóxico."
+    },
+    "description": "Copa rebosante que descansa sobre una mano que sale de unas nubes blancas.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Ace_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Ace_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+]

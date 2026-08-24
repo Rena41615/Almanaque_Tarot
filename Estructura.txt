@@ -1,0 +1,9 @@
+-Secciones: 
+-->Cartas
+--->Arcanos Mayores
+--->Arcanos Menores
+--->Tiradas
+-->Simbolismos
+--->Palos
+--->Números
+--->Colores
